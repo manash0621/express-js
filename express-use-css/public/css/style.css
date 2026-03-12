@@ -1,0 +1,15 @@
+ h1 {
+     color: brown;
+ }
+
+ a {
+     text-decoration: none;
+     padding: 10px 20px;
+     background-color: antiquewhite;
+     color: black;
+     border-radius: 10px;
+ }
+
+ a:hover {
+     background-color: rgb(255, 197, 120);
+ }
